@@ -88,7 +88,7 @@ export default function Index() {
         onChangeText={setQuery}
       />
 
-      <Button title="Search" onPress={search} disabled={searching} />
+      <Button title="Search" onPress={search} disabled={searching} color="#29435f" />
       {showingSearch && <Button title="Clear" onPress={loadDefaultMovies} color="#888" />}
 
       {error && <Text style={styles.error}>{error}</Text>}

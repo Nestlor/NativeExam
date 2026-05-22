@@ -270,10 +270,10 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   btnActive: {
-    backgroundColor: '#4a90e2',
+    backgroundColor: '#244161',
   },
   btnInactive: {
-    backgroundColor: '#ddd',
+    backgroundColor: '#2a2c4d',
   },
   btnText: {
     color: '#fff',

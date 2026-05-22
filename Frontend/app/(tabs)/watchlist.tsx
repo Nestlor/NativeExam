@@ -174,7 +174,7 @@ const styles = StyleSheet.create({
   },
   btn: {
     flex: 1,
-    backgroundColor: '#4a90e2',
+    backgroundColor: '#264972',
     paddingVertical: 8,
     borderRadius: 6,
     alignItems: 'center',

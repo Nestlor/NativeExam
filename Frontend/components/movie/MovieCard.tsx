@@ -139,10 +139,10 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   openBtn: {
-    backgroundColor: "#007AFF",
+    backgroundColor: "#214469",
   },
   favBtn: {
-    backgroundColor: "#FF3B30",
+    backgroundColor: "#3f38a1",
   },
   buttonText: {
     color: "#fff",
